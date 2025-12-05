@@ -1,0 +1,10 @@
+{
+  "name": "lukk-robot-api",
+  "scripts": { "start": "node src/server.js" },
+  "dependencies": {
+    "express": "^4.18.0",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.0.0",
+    "express-rate-limit": "^7.0.0"
+  }
+}
